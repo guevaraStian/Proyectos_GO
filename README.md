@@ -2,7 +2,7 @@
 <h1 style="font-size: 3em; color: #FF0000;">•  PROYECTOS EN GO </h1> 
 
 Este repositorio tiene diferentes proyectos en el lenguje de programacion GO, organizados desde el mas sencillo al mas complejo y cada software diferente al resto.
-Con el fin de ejecutar los siguientes programaa, se realizan los siguientes pasos.
+Con el fin de ejecutar los siguientes programas se realizan los siguientes pasos de descarga, instalación y ejecucion.
 Ir a la pagina web de Python y descargarlo para tu sistema operativo, escoger la opción "add path" buscando poder ejecutar comandos de GO en la terminal de comandos. Luego de descargar go, se procede a instalar git en el computador para poder ejecutar los software creados.
 
 Windows.
